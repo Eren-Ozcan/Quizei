@@ -2,32 +2,12 @@
 
 ## Store / Marketing Assets
 
-Marketing assets such as the store listing, feature graphic, icon and screenshots
-are **never committed to this public repo**. They are saved in two places:
-
-1. A local, gitignored copy: `docs/store-assets-originals/`.
-2. A private backup repo: `C:\Projects\pictures\Sahi\` (the local clone of the
-   private `Eren-Ozcan/pictures` repo) — copy them there, then commit+push in that
-   repo.
+Pictures repo folder: `C:\Projects\pictures\Sahi\`.
 
 ## Licensing
 
-This repo is proprietary: the root `LICENSE` is an all-rights-reserved notice
-(copyright Eren Ozcan), and GitHub therefore reports no open-source license.
-Never replace it with MIT or any other permissive licence, and never leave a
-scaffold's own LICENSE file (Expo's, Unity's, a starter template's) in the repo
-root — that would publish this project under someone else's terms.
-
-No third-party fonts or asset packs are bundled. If you add one, keep its licence
-text in the repo, ship that text with the build when the licence demands it (SIL
-OFL fonts do), and create a `THIRD-PARTY-NOTICES.md` listing it.
-
-`package.json` carries `"license": "UNLICENSED"` alongside `"private": true` —
-keep both, so an accidental `npm publish` cannot push the source to the registry.
-
-## Studio-wide information
-
-For studio-wide questions (not specific to this game) such as the Google account,
-the Play Console developer account, or the status of yilkgames.com/yilkgames_web,
-`C:\Projects\pictures\STUDIO.md` is the single source of truth — it is not
-repeated here.
+Proprietary repo (all-rights-reserved `LICENSE`, copyright Eren Ozcan, not Yilk Games); never
+replace it or leave a scaffold's LICENSE in the root. No third-party fonts or asset packs are
+bundled; when one is added, keep its licence text in the repo, ship it with the build if the
+licence demands it (SIL OFL does), and create `THIRD-PARTY-NOTICES.md`. `package.json` keeps
+`"license": "UNLICENSED"` and `"private": true` so `npm publish` cannot leak the source.
