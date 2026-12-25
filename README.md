@@ -3,6 +3,16 @@
 An absurd-but-true trivia game. The product isn't the answer itself — it's the
 "no way!" moment the answer creates.
 
+**▶ Play it in your browser: <https://eren-ozcan.github.io/Quizei/>** (no install, no account, Turkish and English)
+
+<p align="center">
+  <img src="docs/readme/modes.jpg" alt="Home screen with the four modes: Daily Five, Arena, Comparison Streak and Party" width="240"/>
+  <img src="docs/readme/estimation.jpg" alt="An estimation question after answering: the real answer, a logarithmic ruler and the source link" width="240"/>
+  <img src="docs/readme/comparison.jpg" alt="A comparison question after answering, with both values and the source link" width="240"/>
+</p>
+
+**Status:** playable web prototype. The question pool is still being grown towards 500.
+
 Built on three question formats:
 
 | Format | Question | Scoring |
@@ -10,10 +20,6 @@ Built on three question formats:
 | **Yes / No** | "Does a cockroach live for days after losing its head?" | Right/wrong + speed bonus |
 | **Numeric estimate** | "How many muscles are in an elephant's trunk?" | **Logarithmic** — you score if the order of magnitude is right |
 | **Comparison** | "Which is heavier: a cumulus cloud or a blue whale?" | Pick the right side, keep the streak alive |
-
-This is the web app of the
-[game-ideas #14 — Fun Facts Arena](https://github.com/Eren-Ozcan/game-ideas/blob/master/ideas/14-fun-facts-arena.tr.md)
-idea.
 
 ---
 
@@ -76,10 +82,16 @@ npm run dev        # http://localhost:5173
 | `npm run dev` | Development server |
 | `npm run build` | Type check + production build (`dist/`) |
 | `npm run preview` | Serve the build locally |
-| `npm test` | All tests (53) |
+| `npm test` | All tests |
 | `npm run typecheck` | Type check only |
 | `npm run validate:questions` | Question pool integrity check |
 | `npm run check:sources` | Verify source links over the network |
+
+## The demo
+
+The link at the top is the production build of `master`, published by `.github/workflows/demo.yml` after the tests and
+the question validation pass. The game has no server: streaks, scores and statistics stay in the browser's
+`localStorage`.
 
 ## Architecture
 
